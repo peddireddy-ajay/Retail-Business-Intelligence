@@ -41,3 +41,11 @@ To transform retail transaction data into meaningful business insights using Pyt
 ## Author
 
 Data Analytics Portfolio Project
+
+## Project Structure
+
+- `data/` – Dataset information
+- `notebooks/` – Jupyter Notebook for data exploration
+- `sql/` – SQL scripts for database setup and analysis
+- `powerbi/` – Interactive Power BI dashboard
+- `screenshots/` – Dashboard preview
